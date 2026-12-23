@@ -1,0 +1,1 @@
+Always use the apply_discount tool
