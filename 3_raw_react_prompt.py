@@ -163,7 +163,7 @@ def run_agent(question: str):
 
         print(f"  [Tool Result] {observation}")
 
-        # CHANGE 7: History is one growing string re-sent every iteration (replaces messages.append).
+        # CHANGE 7: History is one growing string re-sent every iteration (replaces messages.append)..
         scratchpad += f"{output}\nObservation: {observation}\nThought:"
 
 
